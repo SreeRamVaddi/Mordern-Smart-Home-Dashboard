@@ -1,6 +1,6 @@
 # Smart Home IoT Data Exploration & Preparation Project
 
-## 📋 Project Summary (1-2 lines)
+## 📋 Project Summary
 
 **A Flask-based web application for exploring and preparing smart home IoT sensor data, featuring data quality analysis, cleaning operations, and interactive visualizations to understand sensor patterns and energy consumption trends.**
 
